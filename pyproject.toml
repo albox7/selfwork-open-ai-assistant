@@ -1,0 +1,21 @@
+[project]
+name = "virtual-assistant"
+version = "0.1.0"
+description = "Chatbot Pippo per ProntoPizza - assistente virtuale basato su OpenAI Assistant e Chainlit"
+authors = [
+    {name = "albox7",email = "16341764+albox7@users.noreply.github.com"}
+]
+requires-python = ">=3.10,<4.0"
+dependencies = [
+    "chainlit (>=2.0.603,<3.0.0)",
+    "openai (>=1.60.2,<2.0.0)",
+    "resend (>=2.6.0,<3.0.0)",
+    "python-dotenv (>=1.0.0,<2.0.0)"
+]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+packages = [{ include = "virtual_assistant" }]
